@@ -241,29 +241,29 @@ Every project where I have a pull request open, or landed one in the last four m
 9. [awesomeSBOM/awesome-sbom](https://github.com/awesomeSBOM/awesome-sbom) — 1 open · last 35d — [#88](https://github.com/awesomeSBOM/awesome-sbom/pull/88)
 10. [TheAlgorithms/Python](https://github.com/TheAlgorithms/Python) — 1 open · last 37d — [#15663](https://github.com/TheAlgorithms/Python/pull/15663)
 11. [prisma/web](https://github.com/prisma/web) — 1 open · last 37d — [#8635](https://github.com/prisma/web/pull/8635)
-12. [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) — last 6d — [#14230](https://github.com/ohmyzsh/ohmyzsh/pull/14230)
-13. [cunla/fakeredis-py](https://github.com/cunla/fakeredis-py) — last 7d — [#657](https://github.com/cunla/fakeredis-py/pull/657)
+12. [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) — last 7d — [#14230](https://github.com/ohmyzsh/ohmyzsh/pull/14230)
+13. [cunla/fakeredis-py](https://github.com/cunla/fakeredis-py) — last 8d — [#657](https://github.com/cunla/fakeredis-py/pull/657)
 14. [Isokex/ron-sports-intelligence-lab](https://github.com/Isokex/ron-sports-intelligence-lab) — 4 merged · last 9d — [#4](https://github.com/Isokex/ron-sports-intelligence-lab/pull/4) [#3](https://github.com/Isokex/ron-sports-intelligence-lab/pull/3) [#2](https://github.com/Isokex/ron-sports-intelligence-lab/pull/2) [#1](https://github.com/Isokex/ron-sports-intelligence-lab/pull/1)
 15. [yoheimuta/protolint](https://github.com/yoheimuta/protolint) — 1 merged · last 9d — [#595](https://github.com/yoheimuta/protolint/pull/595)
 16. [JosssphZhou/poki](https://github.com/JosssphZhou/poki) — 1 merged · last 19d — [#380](https://github.com/JosssphZhou/poki/pull/380)
-17. [gabrielcnr/pytest-datadir](https://github.com/gabrielcnr/pytest-datadir) — 1 merged · last 19d — [#130](https://github.com/gabrielcnr/pytest-datadir/pull/130)
-18. [gy15901580825/Argus](https://github.com/gy15901580825/Argus) — 1 merged · last 19d — [#273](https://github.com/gy15901580825/Argus/pull/273)
-19. [GamehunterKaan/AutoPWN-Suite](https://github.com/GamehunterKaan/AutoPWN-Suite) — 1 merged · last 19d — [#100](https://github.com/GamehunterKaan/AutoPWN-Suite/pull/100)
+17. [GamehunterKaan/AutoPWN-Suite](https://github.com/GamehunterKaan/AutoPWN-Suite) — 1 merged · last 19d — [#100](https://github.com/GamehunterKaan/AutoPWN-Suite/pull/100)
+18. [gabrielcnr/pytest-datadir](https://github.com/gabrielcnr/pytest-datadir) — 1 merged · last 20d — [#130](https://github.com/gabrielcnr/pytest-datadir/pull/130)
+19. [gy15901580825/Argus](https://github.com/gy15901580825/Argus) — 1 merged · last 20d — [#273](https://github.com/gy15901580825/Argus/pull/273)
 20. [Zyrexnn/Cybermes](https://github.com/Zyrexnn/Cybermes) — 1 merged · last 22d — [#75](https://github.com/Zyrexnn/Cybermes/pull/75) [#73](https://github.com/Zyrexnn/Cybermes/pull/73)
-21. [wotschofsky/domain-digger](https://github.com/wotschofsky/domain-digger) — 1 merged · last 24d — [#160](https://github.com/wotschofsky/domain-digger/pull/160)
+21. [wotschofsky/domain-digger](https://github.com/wotschofsky/domain-digger) — 1 merged · last 25d — [#160](https://github.com/wotschofsky/domain-digger/pull/160)
 22. [y49/tlive](https://github.com/y49/tlive) — 1 merged · last 25d — [#111](https://github.com/y49/tlive/pull/111)
 23. [Budibase/docs](https://github.com/Budibase/docs) — 1 merged · last 25d — [#192](https://github.com/Budibase/docs/pull/192)
-24. [openbao/openbao](https://github.com/openbao/openbao) — last 26d — [#4422](https://github.com/openbao/openbao/pull/4422)
-25. [public-apis/public-apis](https://github.com/public-apis/public-apis) — 1 merged · last 26d — [#8527](https://github.com/public-apis/public-apis/pull/8527)
+24. [openbao/openbao](https://github.com/openbao/openbao) — last 27d — [#4422](https://github.com/openbao/openbao/pull/4422)
+25. [public-apis/public-apis](https://github.com/public-apis/public-apis) — 1 merged · last 27d — [#8527](https://github.com/public-apis/public-apis/pull/8527)
 26. [kubernetes-sigs/controller-runtime](https://github.com/kubernetes-sigs/controller-runtime) — last 28d — [#3650](https://github.com/kubernetes-sigs/controller-runtime/pull/3650)
 27. [pchalasani/claude-code-tools](https://github.com/pchalasani/claude-code-tools) — last 28d — [#256](https://github.com/pchalasani/claude-code-tools/pull/256)
-28. [BlessedRebuS/Krawl](https://github.com/BlessedRebuS/Krawl) — 2 merged · last 29d — [#362](https://github.com/BlessedRebuS/Krawl/pull/362) [#360](https://github.com/BlessedRebuS/Krawl/pull/360) [#359](https://github.com/BlessedRebuS/Krawl/pull/359)
-29. [rabbitstack/fibratus](https://github.com/rabbitstack/fibratus) — 2 merged · last 29d — [#751](https://github.com/rabbitstack/fibratus/pull/751) [#750](https://github.com/rabbitstack/fibratus/pull/750)
-30. [samwafgo/SamWaf](https://github.com/samwafgo/SamWaf) — last 29d — [#1049](https://github.com/samwafgo/SamWaf/pull/1049)
-31. [wainmann/agent-manager](https://github.com/wainmann/agent-manager) — 1 merged · last 30d — [#962](https://github.com/wainmann/agent-manager/pull/962)
+28. [samwafgo/SamWaf](https://github.com/samwafgo/SamWaf) — last 29d — [#1049](https://github.com/samwafgo/SamWaf/pull/1049)
+29. [BlessedRebuS/Krawl](https://github.com/BlessedRebuS/Krawl) — 2 merged · last 30d — [#362](https://github.com/BlessedRebuS/Krawl/pull/362) [#360](https://github.com/BlessedRebuS/Krawl/pull/360) [#359](https://github.com/BlessedRebuS/Krawl/pull/359)
+30. [rabbitstack/fibratus](https://github.com/rabbitstack/fibratus) — 2 merged · last 30d — [#751](https://github.com/rabbitstack/fibratus/pull/751) [#750](https://github.com/rabbitstack/fibratus/pull/750)
+31. [wainmann/agent-manager](https://github.com/wainmann/agent-manager) — 1 merged · last 31d — [#962](https://github.com/wainmann/agent-manager/pull/962)
 32. [Nezreka/SoulSync](https://github.com/Nezreka/SoulSync) — 1 merged · last 32d — [#1969](https://github.com/Nezreka/SoulSync/pull/1969) [#1968](https://github.com/Nezreka/SoulSync/pull/1968) [#1956](https://github.com/Nezreka/SoulSync/pull/1956)
-33. [jnv/lists](https://github.com/jnv/lists) — 2 merged · last 34d — [#342](https://github.com/jnv/lists/pull/342) [#341](https://github.com/jnv/lists/pull/341)
-34. [fastapi/fastapi](https://github.com/fastapi/fastapi) — last 35d — [#16634](https://github.com/fastapi/fastapi/pull/16634) [#16628](https://github.com/fastapi/fastapi/pull/16628)
+33. [fastapi/fastapi](https://github.com/fastapi/fastapi) — last 35d — [#16634](https://github.com/fastapi/fastapi/pull/16634) [#16628](https://github.com/fastapi/fastapi/pull/16628)
+34. [jnv/lists](https://github.com/jnv/lists) — 2 merged · last 35d — [#342](https://github.com/jnv/lists/pull/342) [#341](https://github.com/jnv/lists/pull/341)
 35. [dab00gieman/campusflow-hades-ii](https://github.com/dab00gieman/campusflow-hades-ii) — 12 merged · last 38d — [#31](https://github.com/dab00gieman/campusflow-hades-ii/pull/31) [#30](https://github.com/dab00gieman/campusflow-hades-ii/pull/30) [#29](https://github.com/dab00gieman/campusflow-hades-ii/pull/29) [#28](https://github.com/dab00gieman/campusflow-hades-ii/pull/28)
 36. [dab00gieman/campusflow-zeus-ii](https://github.com/dab00gieman/campusflow-zeus-ii) — 14 merged · last 38d — [#22](https://github.com/dab00gieman/campusflow-zeus-ii/pull/22) [#21](https://github.com/dab00gieman/campusflow-zeus-ii/pull/21) [#20](https://github.com/dab00gieman/campusflow-zeus-ii/pull/20) [#19](https://github.com/dab00gieman/campusflow-zeus-ii/pull/19)
 37. [dab00gieman/dab00gieman](https://github.com/dab00gieman/dab00gieman) — 1 merged · last 46d — [#1](https://github.com/dab00gieman/dab00gieman/pull/1)
@@ -297,22 +297,22 @@ Every project where I have a pull request open, or landed one in the last four m
 
 | Right now | Reading | Move |
 |---|---|---|
-| Contributions (365d) | 1408 total | ▼ 37 in 30d |
-| Last 30 days | 554 | see the activity card |
+| Contributions (365d) | 1412 total | ▼ 72 in 30d |
+| Last 30 days | 538 | see the activity card |
 
 | Metric | Last 365 days | Move |
 |---|---:|---|
-| Contributions | 1408 | ▲ 536 in 30d |
-| Commits | 792 | ▲ 365 in 30d |
-| Pull requests | 207 | ▲ 113 in 30d |
+| Contributions | 1412 | ▲ 536 in 30d |
+| Commits | 794 | ▲ 365 in 30d |
+| Pull requests | 207 | ▲ 112 in 30d |
 | Issues | 19 | ▲ 2 in 30d |
-| Reviews | 2 | ▲ 1 in 30d |
-| Current streak | 89d | — |
+| Reviews | 4 | ▲ 3 in 30d |
+| Current streak | 0d | — |
 | Longest streak | 89d | — |
 | Repositories | 61 | — |
 | Stars earned | 140 | ▲ 35 in 30d |
-| Followers | 35 | ▲ 1 in 30d |
-| Collaborative acts | 228 (16.2% of all) | — |
+| Followers | 35 | flat over 30d |
+| Collaborative acts | 230 (16.3% of all) | — |
 
 | Language | Share | Tracked size |
 |---|---:|---:|
@@ -323,31 +323,31 @@ Every project where I have a pull request open, or landed one in the last four m
 
 | Commit rhythm | Value |
 |---|---:|
-| Busiest slot | Sat 13:00 (30 commits) |
-| Sample | 705 recent commits |
+| Busiest slot | Sat 13:00 (31 commits) |
+| Sample | 713 recent commits |
 | Nights, 22:00–06:00 | 14% of the sample |
 | Clock | UTC — every stamp came back without an offset |
 
 | Year | Contributions |
 |---|---:|
 | 2025 | 17 |
-| 2026 | 1398 |
+| 2026 | 1402 |
 
 | Building | Commits | Size | Stars | Last push | State | Access |
 |---|---:|---:|---:|---|---|---|
 | fast-dev | 1909 | 14.2 MB | 2 | 2026-10-27 | quiet | private |
-| [mgkvibez](https://github.com/mgkvibez/mgkvibez) | 486 | 3.8 MB | 3 | 2026-12-04 | occupied | public |
+| [mgkvibez](https://github.com/mgkvibez/mgkvibez) | 487 | 3.8 MB | 3 | 2026-12-04 | occupied | public |
 | ron-weasley-ii | 289 | 2.3 MB | 2 | 2026-11-25 | occupied | private |
 | [standalone-webcontainer](https://github.com/mgkvibez/standalone-webcontainer) | 243 | 8.4 MB | 3 | 2026-11-20 | occupied | public |
 | Tinda | 91 | 904 kB | 2 | 2026-10-16 | quiet | private |
 | [elfwasm](https://github.com/mgkvibez/elfwasm) | 61 | 651 kB | 3 | 2026-11-15 | occupied | public |
 | [openclaw-profile-cards](https://github.com/mgkvibez/openclaw-profile-cards) | 31 | 433 kB | 2 | 2026-11-11 | occupied | public |
 | moviebox-api-poc | 28 | 123 kB | 0 | 2026-11-30 | occupied | private |
+| [migsafe](https://github.com/mgkvibez/migsafe) | 22 | 138 kB | 2 | 2026-12-04 | occupied | public |
 | [ci-whisper](https://github.com/mgkvibez/ci-whisper) | 21 | 226 kB | 16 | 2026-11-02 | quiet | public |
 | [Lisa-1](https://github.com/mgkvibez/Lisa-1) | 19 | 16.5 MB | 2 | 2026-10-31 | quiet | public |
 | [Godmode_Ai](https://github.com/mgkvibez/Godmode_Ai) | 18 | 96 kB | 2 | 2026-10-31 | quiet | public |
-| [migsafe](https://github.com/mgkvibez/migsafe) | 16 | 124 kB | 2 | 2026-11-01 | quiet | public |
-| [depdrift](https://github.com/mgkvibez/depdrift) | 15 | 73 kB | 4 | 2026-11-13 | occupied | public |
+| [depdrift](https://github.com/mgkvibez/depdrift) | 17 | 77 kB | 4 | 2026-12-04 | occupied | public |
 | [mgk-recon](https://github.com/mgkvibez/mgk-recon) | 15 | 34 kB | 2 | 2026-10-31 | quiet | public |
 | [perimeter-watch](https://github.com/mgkvibez/perimeter-watch) | 15 | 45 kB | 2 | 2026-10-31 | quiet | public |
 | [reportforge](https://github.com/mgkvibez/reportforge) | 13 | 33 kB | 2 | 2026-10-31 | quiet | public |
@@ -399,7 +399,7 @@ Every project where I have a pull request open, or landed one in the last four m
 
 _Private repositories are listed for their activity only — they are not linked, because the link would 404 for everyone but me._
 
-_Generated by `cards/` on 2026-12-04, from the live GitHub GraphQL API. Table maintained between the cards:table markers._
+_Generated by `cards/` on 2026-12-05, from the live GitHub GraphQL API. Table maintained between the cards:table markers._
 <!-- cards:table:end -->
 
 </details>
