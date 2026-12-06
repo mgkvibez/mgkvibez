@@ -22,13 +22,13 @@
 <circle cx="366.0" cy="120" r="4" fill="#00ff41"/>
 <text x="438" y="124" fill="#00ff41" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" text-anchor="end" font-weight="normal">▲ 2.1 pt</text>
 <text x="18" y="150" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" text-anchor="start" font-weight="normal">Python</text>
-<line x1="188.48487051663994" y1="146" x2="183.21403840026954" y2="146" stroke="#1f2730" stroke-width="2"/>
-<circle cx="188.5" cy="146" r="4" fill="#0d1117" stroke="#8b949e" stroke-width="1.5"/>
+<line x1="188.61453384285477" y1="146" x2="183.21403840026954" y2="146" stroke="#1f2730" stroke-width="2"/>
+<circle cx="188.6" cy="146" r="4" fill="#0d1117" stroke="#8b949e" stroke-width="1.5"/>
 <circle cx="183.2" cy="146" r="4" fill="#00ff41"/>
-<text x="438" y="150" fill="#f85149" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" text-anchor="end" font-weight="normal">▼ 1.6 pt</text>
+<text x="438" y="150" fill="#f85149" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" text-anchor="end" font-weight="normal">▼ 1.7 pt</text>
 <text x="18" y="176" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" text-anchor="start" font-weight="normal">JavaScript</text>
-<line x1="134.51251097972843" y1="172" x2="133.7361157141919" y2="172" stroke="#1f2730" stroke-width="2"/>
-<circle cx="134.5" cy="172" r="4" fill="#0d1117" stroke="#8b949e" stroke-width="1.5"/>
+<line x1="134.44767931662102" y1="172" x2="133.7361157141919" y2="172" stroke="#1f2730" stroke-width="2"/>
+<circle cx="134.4" cy="172" r="4" fill="#0d1117" stroke="#8b949e" stroke-width="1.5"/>
 <circle cx="133.7" cy="172" r="4" fill="#00ff41"/>
 <text x="438" y="176" fill="#f85149" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" text-anchor="end" font-weight="normal">▼ 0.2 pt</text>
 </svg>
