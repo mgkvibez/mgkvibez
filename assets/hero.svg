@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="heroTitle heroDesc">
   <title id="heroTitle">Terminal boot sequence for mgkvibez</title>
-  <desc id="heroDesc">A CRT terminal types an ssh session, then prints 47 public repositories, 122 stars, 34 followers and the top languages.</desc>
+  <desc id="heroDesc">A CRT terminal types an ssh session, then prints 48 public repositories, 122 stars, 34 followers and the top languages.</desc>
   <defs>
     <linearGradient id="shieldFill" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#00ff41" stop-opacity="0.22"/>
@@ -84,7 +84,7 @@
         <text x="430" y="203" fill="#c9d1d9">1y 10m  since Feb 2025</text>
       </g><g class="row" style="--d:2.24s">
         <text x="316" y="228" class="lbl">REPOS</text>
-        <text x="430" y="228" fill="#c9d1d9">47 public</text>
+        <text x="430" y="228" fill="#c9d1d9">48 public</text>
       </g><g class="row" style="--d:2.36s">
         <text x="316" y="253" class="lbl">STARS</text>
         <text x="430" y="253" fill="#00ff41">122</text>
