@@ -66,7 +66,7 @@
 <rect x="370" y="91" width="12" height="12" rx="2" fill="#161b22"/>
 <rect x="385" y="91" width="12" height="12" rx="2" fill="#161b22"/>
 <text x="34" y="116" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" text-anchor="end" font-weight="normal">Wed</text>
-<rect x="40" y="106" width="12" height="12" rx="2" fill="#161b22"/>
+<rect x="40" y="106" width="12" height="12" rx="2" fill="#123d1f"/>
 <rect x="55" y="106" width="12" height="12" rx="2" fill="#161b22"/>
 <rect x="70" y="106" width="12" height="12" rx="2" fill="#161b22"/>
 <rect x="85" y="106" width="12" height="12" rx="2" fill="#161b22"/>
@@ -100,7 +100,7 @@
 <rect x="130" y="121" width="12" height="12" rx="2" fill="#123d1f"/>
 <rect x="145" y="121" width="12" height="12" rx="2" fill="#123d1f"/>
 <rect x="160" y="121" width="12" height="12" rx="2" fill="#123d1f"/>
-<rect x="175" y="121" width="12" height="12" rx="2" fill="#1f7a33"/>
+<rect x="175" y="121" width="12" height="12" rx="2" fill="#123d1f"/>
 <rect x="190" y="121" width="12" height="12" rx="2" fill="#00ff41"/>
 <rect x="205" y="121" width="12" height="12" rx="2" fill="#39d353"/>
 <rect x="220" y="121" width="12" height="12" rx="2" fill="#00ff41"/>
