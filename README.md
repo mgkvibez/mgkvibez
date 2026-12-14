@@ -230,50 +230,50 @@ Every project where I have a pull request open, or landed one in the last four m
 <!-- upstream:start -->
 44 projects · 11 open · 58 merged in the last 120 days
 
-1. [supabase/supabase](https://github.com/supabase/supabase) — 1 open · last 1d — [#52443](https://github.com/supabase/supabase/pull/52443)
-2. [xiaYuTian11/maskit](https://github.com/xiaYuTian11/maskit) — 1 open · last 7d — [#55](https://github.com/xiaYuTian11/maskit/pull/55)
-3. [nolar/kopf](https://github.com/nolar/kopf) — 1 open · last 20d — [#1347](https://github.com/nolar/kopf/pull/1347) [#1344](https://github.com/nolar/kopf/pull/1344)
+1. [supabase/supabase](https://github.com/supabase/supabase) — 1 open · last 2d — [#52443](https://github.com/supabase/supabase/pull/52443)
+2. [xiaYuTian11/maskit](https://github.com/xiaYuTian11/maskit) — 1 open · last 8d — [#55](https://github.com/xiaYuTian11/maskit/pull/55)
+3. [nolar/kopf](https://github.com/nolar/kopf) — 1 open · last 21d — [#1347](https://github.com/nolar/kopf/pull/1347) [#1344](https://github.com/nolar/kopf/pull/1344)
 4. [dnaeon/go-vcr](https://github.com/dnaeon/go-vcr) — 1 open · last 31d — [#156](https://github.com/dnaeon/go-vcr/pull/156)
-5. [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) — 1 open · last 32d — [#1541](https://github.com/bilawalsidhu/gods-eye-view/pull/1541)
-6. [vmfunc/sif](https://github.com/vmfunc/sif) — 1 open · last 33d — [#436](https://github.com/vmfunc/sif/pull/436)
-7. [anchore/syft](https://github.com/anchore/syft) — 1 open · last 34d — [#5547](https://github.com/anchore/syft/pull/5547)
-8. [portainer/portainer-docs](https://github.com/portainer/portainer-docs) — 1 open · last 34d — [#303](https://github.com/portainer/portainer-docs/pull/303)
+5. [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) — 1 open · last 33d — [#1541](https://github.com/bilawalsidhu/gods-eye-view/pull/1541)
+6. [anchore/syft](https://github.com/anchore/syft) — 1 open · last 34d — [#5547](https://github.com/anchore/syft/pull/5547)
+7. [vmfunc/sif](https://github.com/vmfunc/sif) — 1 open · last 34d — [#436](https://github.com/vmfunc/sif/pull/436)
+8. [portainer/portainer-docs](https://github.com/portainer/portainer-docs) — 1 open · last 35d — [#303](https://github.com/portainer/portainer-docs/pull/303)
 9. [awesomeSBOM/awesome-sbom](https://github.com/awesomeSBOM/awesome-sbom) — 1 open · last 44d — [#88](https://github.com/awesomeSBOM/awesome-sbom/pull/88)
-10. [TheAlgorithms/Python](https://github.com/TheAlgorithms/Python) — 1 open · last 45d — [#15663](https://github.com/TheAlgorithms/Python/pull/15663)
-11. [prisma/web](https://github.com/prisma/web) — 1 open · last 45d — [#8635](https://github.com/prisma/web/pull/8635)
+10. [TheAlgorithms/Python](https://github.com/TheAlgorithms/Python) — 1 open · last 46d — [#15663](https://github.com/TheAlgorithms/Python/pull/15663)
+11. [prisma/web](https://github.com/prisma/web) — 1 open · last 46d — [#8635](https://github.com/prisma/web/pull/8635)
 12. [LvcidPsyche/auto-browser](https://github.com/LvcidPsyche/auto-browser) — 1 merged · last 0d — [#290](https://github.com/LvcidPsyche/auto-browser/pull/290)
 13. [Enderfga/claw-orchestrator](https://github.com/Enderfga/claw-orchestrator) — 1 merged · last 7d — [#199](https://github.com/Enderfga/claw-orchestrator/pull/199)
-14. [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) — last 15d — [#14230](https://github.com/ohmyzsh/ohmyzsh/pull/14230)
-15. [cunla/fakeredis-py](https://github.com/cunla/fakeredis-py) — last 16d — [#657](https://github.com/cunla/fakeredis-py/pull/657)
-16. [Isokex/ron-sports-intelligence-lab](https://github.com/Isokex/ron-sports-intelligence-lab) — 4 merged · last 17d — [#4](https://github.com/Isokex/ron-sports-intelligence-lab/pull/4) [#3](https://github.com/Isokex/ron-sports-intelligence-lab/pull/3) [#2](https://github.com/Isokex/ron-sports-intelligence-lab/pull/2) [#1](https://github.com/Isokex/ron-sports-intelligence-lab/pull/1)
+14. [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) — last 16d — [#14230](https://github.com/ohmyzsh/ohmyzsh/pull/14230)
+15. [cunla/fakeredis-py](https://github.com/cunla/fakeredis-py) — last 17d — [#657](https://github.com/cunla/fakeredis-py/pull/657)
+16. [Isokex/ron-sports-intelligence-lab](https://github.com/Isokex/ron-sports-intelligence-lab) — 4 merged · last 18d — [#4](https://github.com/Isokex/ron-sports-intelligence-lab/pull/4) [#3](https://github.com/Isokex/ron-sports-intelligence-lab/pull/3) [#2](https://github.com/Isokex/ron-sports-intelligence-lab/pull/2) [#1](https://github.com/Isokex/ron-sports-intelligence-lab/pull/1)
 17. [yoheimuta/protolint](https://github.com/yoheimuta/protolint) — 1 merged · last 18d — [#595](https://github.com/yoheimuta/protolint/pull/595)
-18. [JosssphZhou/poki](https://github.com/JosssphZhou/poki) — 1 merged · last 27d — [#380](https://github.com/JosssphZhou/poki/pull/380)
-19. [GamehunterKaan/AutoPWN-Suite](https://github.com/GamehunterKaan/AutoPWN-Suite) — 1 merged · last 27d — [#100](https://github.com/GamehunterKaan/AutoPWN-Suite/pull/100)
-20. [gabrielcnr/pytest-datadir](https://github.com/gabrielcnr/pytest-datadir) — 1 merged · last 28d — [#130](https://github.com/gabrielcnr/pytest-datadir/pull/130)
-21. [gy15901580825/Argus](https://github.com/gy15901580825/Argus) — 1 merged · last 28d — [#273](https://github.com/gy15901580825/Argus/pull/273)
-22. [Zyrexnn/Cybermes](https://github.com/Zyrexnn/Cybermes) — 1 merged · last 30d — [#75](https://github.com/Zyrexnn/Cybermes/pull/75) [#73](https://github.com/Zyrexnn/Cybermes/pull/73)
-23. [wotschofsky/domain-digger](https://github.com/wotschofsky/domain-digger) — 1 merged · last 33d — [#160](https://github.com/wotschofsky/domain-digger/pull/160)
+18. [JosssphZhou/poki](https://github.com/JosssphZhou/poki) — 1 merged · last 28d — [#380](https://github.com/JosssphZhou/poki/pull/380)
+19. [GamehunterKaan/AutoPWN-Suite](https://github.com/GamehunterKaan/AutoPWN-Suite) — 1 merged · last 28d — [#100](https://github.com/GamehunterKaan/AutoPWN-Suite/pull/100)
+20. [gabrielcnr/pytest-datadir](https://github.com/gabrielcnr/pytest-datadir) — 1 merged · last 29d — [#130](https://github.com/gabrielcnr/pytest-datadir/pull/130)
+21. [gy15901580825/Argus](https://github.com/gy15901580825/Argus) — 1 merged · last 29d — [#273](https://github.com/gy15901580825/Argus/pull/273)
+22. [Zyrexnn/Cybermes](https://github.com/Zyrexnn/Cybermes) — 1 merged · last 31d — [#75](https://github.com/Zyrexnn/Cybermes/pull/75) [#73](https://github.com/Zyrexnn/Cybermes/pull/73)
+23. [wotschofsky/domain-digger](https://github.com/wotschofsky/domain-digger) — 1 merged · last 34d — [#160](https://github.com/wotschofsky/domain-digger/pull/160)
 24. [y49/tlive](https://github.com/y49/tlive) — 1 merged · last 34d — [#111](https://github.com/y49/tlive/pull/111)
 25. [Budibase/docs](https://github.com/Budibase/docs) — 1 merged · last 34d — [#192](https://github.com/Budibase/docs/pull/192)
-26. [openbao/openbao](https://github.com/openbao/openbao) — last 35d — [#4422](https://github.com/openbao/openbao/pull/4422)
-27. [public-apis/public-apis](https://github.com/public-apis/public-apis) — 1 merged · last 35d — [#8527](https://github.com/public-apis/public-apis/pull/8527)
-28. [pchalasani/claude-code-tools](https://github.com/pchalasani/claude-code-tools) — last 36d — [#256](https://github.com/pchalasani/claude-code-tools/pull/256)
-29. [kubernetes-sigs/controller-runtime](https://github.com/kubernetes-sigs/controller-runtime) — last 37d — [#3650](https://github.com/kubernetes-sigs/controller-runtime/pull/3650)
-30. [BlessedRebuS/Krawl](https://github.com/BlessedRebuS/Krawl) — 2 merged · last 38d — [#362](https://github.com/BlessedRebuS/Krawl/pull/362) [#360](https://github.com/BlessedRebuS/Krawl/pull/360) [#359](https://github.com/BlessedRebuS/Krawl/pull/359)
-31. [rabbitstack/fibratus](https://github.com/rabbitstack/fibratus) — 2 merged · last 38d — [#751](https://github.com/rabbitstack/fibratus/pull/751) [#750](https://github.com/rabbitstack/fibratus/pull/750)
-32. [samwafgo/SamWaf](https://github.com/samwafgo/SamWaf) — last 38d — [#1049](https://github.com/samwafgo/SamWaf/pull/1049)
-33. [wainmann/agent-manager](https://github.com/wainmann/agent-manager) — 1 merged · last 39d — [#962](https://github.com/wainmann/agent-manager/pull/962)
-34. [Nezreka/SoulSync](https://github.com/Nezreka/SoulSync) — 1 merged · last 40d — [#1969](https://github.com/Nezreka/SoulSync/pull/1969) [#1968](https://github.com/Nezreka/SoulSync/pull/1968) [#1956](https://github.com/Nezreka/SoulSync/pull/1956)
-35. [fastapi/fastapi](https://github.com/fastapi/fastapi) — last 43d — [#16634](https://github.com/fastapi/fastapi/pull/16634) [#16628](https://github.com/fastapi/fastapi/pull/16628)
-36. [jnv/lists](https://github.com/jnv/lists) — 2 merged · last 43d — [#342](https://github.com/jnv/lists/pull/342) [#341](https://github.com/jnv/lists/pull/341)
-37. [dab00gieman/campusflow-hades-ii](https://github.com/dab00gieman/campusflow-hades-ii) — 12 merged · last 46d — [#31](https://github.com/dab00gieman/campusflow-hades-ii/pull/31) [#30](https://github.com/dab00gieman/campusflow-hades-ii/pull/30) [#29](https://github.com/dab00gieman/campusflow-hades-ii/pull/29) [#28](https://github.com/dab00gieman/campusflow-hades-ii/pull/28)
-38. [dab00gieman/campusflow-zeus-ii](https://github.com/dab00gieman/campusflow-zeus-ii) — 14 merged · last 46d — [#22](https://github.com/dab00gieman/campusflow-zeus-ii/pull/22) [#21](https://github.com/dab00gieman/campusflow-zeus-ii/pull/21) [#20](https://github.com/dab00gieman/campusflow-zeus-ii/pull/20) [#19](https://github.com/dab00gieman/campusflow-zeus-ii/pull/19)
-39. [dab00gieman/dab00gieman](https://github.com/dab00gieman/dab00gieman) — 1 merged · last 54d — [#1](https://github.com/dab00gieman/dab00gieman/pull/1)
-40. [dab00gieman/Bolt.diy](https://github.com/dab00gieman/Bolt.diy) — 1 merged · last 54d — [#1](https://github.com/dab00gieman/Bolt.diy/pull/1)
-41. [dab00gieman/Group-Blue](https://github.com/dab00gieman/Group-Blue) — 1 merged · last 54d — [#1](https://github.com/dab00gieman/Group-Blue/pull/1)
-42. [dab00gieman/python_study](https://github.com/dab00gieman/python_study) — 3 merged · last 54d — [#6](https://github.com/dab00gieman/python_study/pull/6) [#5](https://github.com/dab00gieman/python_study/pull/5) [#4](https://github.com/dab00gieman/python_study/pull/4)
-43. [melodexs/Melodexs-Connect](https://github.com/melodexs/Melodexs-Connect) — 1 merged · last 58d — [#2](https://github.com/melodexs/Melodexs-Connect/pull/2)
-44. [melodexs/campus_flow](https://github.com/melodexs/campus_flow) — 1 merged · last 58d — [#23](https://github.com/melodexs/campus_flow/pull/23)
+26. [openbao/openbao](https://github.com/openbao/openbao) — last 36d — [#4422](https://github.com/openbao/openbao/pull/4422)
+27. [public-apis/public-apis](https://github.com/public-apis/public-apis) — 1 merged · last 36d — [#8527](https://github.com/public-apis/public-apis/pull/8527)
+28. [kubernetes-sigs/controller-runtime](https://github.com/kubernetes-sigs/controller-runtime) — last 37d — [#3650](https://github.com/kubernetes-sigs/controller-runtime/pull/3650)
+29. [pchalasani/claude-code-tools](https://github.com/pchalasani/claude-code-tools) — last 37d — [#256](https://github.com/pchalasani/claude-code-tools/pull/256)
+30. [samwafgo/SamWaf](https://github.com/samwafgo/SamWaf) — last 38d — [#1049](https://github.com/samwafgo/SamWaf/pull/1049)
+31. [BlessedRebuS/Krawl](https://github.com/BlessedRebuS/Krawl) — 2 merged · last 39d — [#362](https://github.com/BlessedRebuS/Krawl/pull/362) [#360](https://github.com/BlessedRebuS/Krawl/pull/360) [#359](https://github.com/BlessedRebuS/Krawl/pull/359)
+32. [rabbitstack/fibratus](https://github.com/rabbitstack/fibratus) — 2 merged · last 39d — [#751](https://github.com/rabbitstack/fibratus/pull/751) [#750](https://github.com/rabbitstack/fibratus/pull/750)
+33. [wainmann/agent-manager](https://github.com/wainmann/agent-manager) — 1 merged · last 40d — [#962](https://github.com/wainmann/agent-manager/pull/962)
+34. [Nezreka/SoulSync](https://github.com/Nezreka/SoulSync) — 1 merged · last 41d — [#1969](https://github.com/Nezreka/SoulSync/pull/1969) [#1968](https://github.com/Nezreka/SoulSync/pull/1968) [#1956](https://github.com/Nezreka/SoulSync/pull/1956)
+35. [fastapi/fastapi](https://github.com/fastapi/fastapi) — last 44d — [#16634](https://github.com/fastapi/fastapi/pull/16634) [#16628](https://github.com/fastapi/fastapi/pull/16628)
+36. [jnv/lists](https://github.com/jnv/lists) — 2 merged · last 44d — [#342](https://github.com/jnv/lists/pull/342) [#341](https://github.com/jnv/lists/pull/341)
+37. [dab00gieman/campusflow-hades-ii](https://github.com/dab00gieman/campusflow-hades-ii) — 12 merged · last 47d — [#31](https://github.com/dab00gieman/campusflow-hades-ii/pull/31) [#30](https://github.com/dab00gieman/campusflow-hades-ii/pull/30) [#29](https://github.com/dab00gieman/campusflow-hades-ii/pull/29) [#28](https://github.com/dab00gieman/campusflow-hades-ii/pull/28)
+38. [dab00gieman/campusflow-zeus-ii](https://github.com/dab00gieman/campusflow-zeus-ii) — 14 merged · last 47d — [#22](https://github.com/dab00gieman/campusflow-zeus-ii/pull/22) [#21](https://github.com/dab00gieman/campusflow-zeus-ii/pull/21) [#20](https://github.com/dab00gieman/campusflow-zeus-ii/pull/20) [#19](https://github.com/dab00gieman/campusflow-zeus-ii/pull/19)
+39. [dab00gieman/dab00gieman](https://github.com/dab00gieman/dab00gieman) — 1 merged · last 55d — [#1](https://github.com/dab00gieman/dab00gieman/pull/1)
+40. [dab00gieman/Bolt.diy](https://github.com/dab00gieman/Bolt.diy) — 1 merged · last 55d — [#1](https://github.com/dab00gieman/Bolt.diy/pull/1)
+41. [dab00gieman/Group-Blue](https://github.com/dab00gieman/Group-Blue) — 1 merged · last 55d — [#1](https://github.com/dab00gieman/Group-Blue/pull/1)
+42. [dab00gieman/python_study](https://github.com/dab00gieman/python_study) — 3 merged · last 55d — [#6](https://github.com/dab00gieman/python_study/pull/6) [#5](https://github.com/dab00gieman/python_study/pull/5) [#4](https://github.com/dab00gieman/python_study/pull/4)
+43. [melodexs/Melodexs-Connect](https://github.com/melodexs/Melodexs-Connect) — 1 merged · last 59d — [#2](https://github.com/melodexs/Melodexs-Connect/pull/2)
+44. [melodexs/campus_flow](https://github.com/melodexs/campus_flow) — 1 merged · last 59d — [#23](https://github.com/melodexs/campus_flow/pull/23)
 <!-- upstream:end -->
 
 > Rendered hourly by `cards/card_upstream.py` from the pull requests I authored, in the same pass as the other cards. Repositories I own are excluded and the window is four months, so it stays a picture of where I am working now rather than a list of everything I ever touched. Open work sits at the top; a node turns amber while something is waiting on a maintainer and green once it lands.
@@ -299,22 +299,22 @@ Every project where I have a pull request open, or landed one in the last four m
 
 | Right now | Reading | Move |
 |---|---|---|
-| Contributions (365d) | 1425 total | ▼ 749 in 30d |
-| Last 30 days | 208 | see the activity card |
+| Contributions (365d) | 1448 total | ▼ 777 in 30d |
+| Last 30 days | 201 | see the activity card |
 
 | Metric | Last 365 days | Move |
 |---|---:|---|
-| Contributions | 1425 | ▲ 155 in 30d |
-| Commits | 810 | ▲ 100 in 30d |
-| Pull requests | 209 | ▲ 22 in 30d |
+| Contributions | 1448 | ▲ 174 in 30d |
+| Commits | 830 | ▲ 118 in 30d |
+| Pull requests | 209 | ▲ 21 in 30d |
 | Issues | 19 | ▲ 2 in 30d |
 | Reviews | 5 | ▲ 3 in 30d |
-| Current streak | 98d | — |
+| Current streak | 0d | — |
 | Longest streak | 98d | — |
 | Repositories | 62 | — |
 | Stars earned | 140 | ▲ 12 in 30d |
-| Followers | 35 | ▲ 4 in 30d |
-| Collaborative acts | 233 (16.4% of all) | — |
+| Followers | 34 | ▲ 2 in 30d |
+| Collaborative acts | 233 (16.1% of all) | — |
 
 | Language | Share | Tracked size |
 |---|---:|---:|
@@ -326,83 +326,83 @@ Every project where I have a pull request open, or landed one in the last four m
 | Commit rhythm | Value |
 |---|---:|
 | Busiest slot | Sat 13:00 (32 commits) |
-| Sample | 715 recent commits |
-| Nights, 22:00–06:00 | 14% of the sample |
+| Sample | 735 recent commits |
+| Nights, 22:00–06:00 | 13% of the sample |
 | Clock | UTC — every stamp came back without an offset |
 
 | Year | Contributions |
 |---|---:|
 | 2025 | 17 |
-| 2026 | 1425 |
+| 2026 | 1448 |
 
 | Building | Commits | Size | Stars | Last push | State | Access |
 |---|---:|---:|---:|---|---|---|
 | fast-dev | 1909 | 14.2 MB | 2 | 2026-10-27 | quiet | private |
-| [mgkvibez](https://github.com/mgkvibez/mgkvibez) | 520 | 3.5 MB | 3 | 2026-12-12 | occupied | public |
+| [mgkvibez](https://github.com/mgkvibez/mgkvibez) | 523 | 3.6 MB | 3 | 2026-12-13 | occupied | public |
 | ron-weasley-ii | 289 | 2.3 MB | 2 | 2026-11-25 | occupied | private |
 | [standalone-webcontainer](https://github.com/mgkvibez/standalone-webcontainer) | 243 | 8.4 MB | 3 | 2026-11-20 | occupied | public |
-| Tinda | 91 | 904 kB | 2 | 2026-10-16 | quiet | private |
+| Tinda | 92 | 600 kB | 2 | 2026-12-13 | occupied | private |
 | [elfwasm](https://github.com/mgkvibez/elfwasm) | 61 | 651 kB | 3 | 2026-11-15 | occupied | public |
-| [openclaw-profile-cards](https://github.com/mgkvibez/openclaw-profile-cards) | 31 | 433 kB | 2 | 2026-11-11 | quiet | public |
+| [openclaw-profile-cards](https://github.com/mgkvibez/openclaw-profile-cards) | 33 | 452 kB | 2 | 2026-12-13 | occupied | public |
 | moviebox-api-poc | 28 | 123 kB | 0 | 2026-11-30 | occupied | private |
+| [ci-whisper](https://github.com/mgkvibez/ci-whisper) | 23 | 229 kB | 16 | 2026-12-13 | occupied | public |
 | [migsafe](https://github.com/mgkvibez/migsafe) | 22 | 138 kB | 2 | 2026-12-04 | occupied | public |
-| [ci-whisper](https://github.com/mgkvibez/ci-whisper) | 21 | 226 kB | 16 | 2026-11-02 | quiet | public |
 | [Lisa-1](https://github.com/mgkvibez/Lisa-1) | 19 | 16.5 MB | 2 | 2026-10-31 | quiet | public |
 | [Godmode_Ai](https://github.com/mgkvibez/Godmode_Ai) | 18 | 96 kB | 2 | 2026-10-31 | quiet | public |
 | [depdrift](https://github.com/mgkvibez/depdrift) | 17 | 77 kB | 4 | 2026-12-04 | occupied | public |
 | [mgk-recon](https://github.com/mgkvibez/mgk-recon) | 15 | 34 kB | 2 | 2026-10-31 | quiet | public |
 | [perimeter-watch](https://github.com/mgkvibez/perimeter-watch) | 15 | 45 kB | 2 | 2026-10-31 | quiet | public |
 | [reportforge](https://github.com/mgkvibez/reportforge) | 13 | 33 kB | 2 | 2026-10-31 | quiet | public |
-| [tokentracker](https://github.com/mgkvibez/tokentracker) | 11 | 68 kB | 2 | 2026-10-31 | quiet | public |
+| [tokentracker](https://github.com/mgkvibez/tokentracker) | 12 | 69 kB | 2 | 2026-12-13 | occupied | public |
 | [ooxml-writer](https://github.com/mgkvibez/ooxml-writer) | 10 | 80 kB | 3 | 2026-11-10 | quiet | public |
 | [xlparity](https://github.com/mgkvibez/xlparity) | 10 | 66 kB | 3 | 2026-11-10 | quiet | public |
 | [reflowpdf](https://github.com/mgkvibez/reflowpdf) | 9 | 112 kB | 3 | 2026-11-10 | quiet | public |
 | [paymock](https://github.com/mgkvibez/paymock) | 9 | 42 kB | 2 | 2026-10-31 | quiet | public |
+| [agentic-harness-orchestrator](https://github.com/mgkvibez/agentic-harness-orchestrator) | 8 | 104 kB | 5 | 2026-12-13 | occupied | public |
 | [sentinel-skills](https://github.com/mgkvibez/sentinel-skills) | 8 | 70 kB | 2 | 2026-10-31 | quiet | public |
 | kratos-ii | 8 | 108 kB | 2 | 2026-09-15 | quiet | private |
 | odia | 8 | 4.3 MB | 1 | 2026-06-18 | dormant | private |
+| [flakedetective](https://github.com/mgkvibez/flakedetective) | 7 | 40 kB | 2 | 2026-12-13 | occupied | public |
+| [doc-drift](https://github.com/mgkvibez/doc-drift) | 7 | 22 kB | 2 | 2026-12-13 | occupied | public |
 | [brepcad](https://github.com/mgkvibez/brepcad) | 7 | 61 kB | 3 | 2026-11-10 | quiet | public |
 | [voiceprint](https://github.com/mgkvibez/voiceprint) | 7 | 96 kB | 3 | 2026-11-05 | quiet | public |
-| [agentic-harness-orchestrator](https://github.com/mgkvibez/agentic-harness-orchestrator) | 7 | 103 kB | 5 | 2026-10-31 | quiet | public |
 | [sharpsharp-bmoni](https://github.com/mgkvibez/sharpsharp-bmoni) | 7 | 65 kB | 2 | 2026-10-31 | quiet | public |
 | [voxserve](https://github.com/mgkvibez/voxserve) | 7 | 29 kB | 2 | 2026-10-31 | quiet | public |
+| [paystack-webhooks](https://github.com/mgkvibez/paystack-webhooks) | 6 | 51 kB | 2 | 2026-12-13 | occupied | public |
+| [webhook-outbox](https://github.com/mgkvibez/webhook-outbox) | 6 | 43 kB | 3 | 2026-12-13 | occupied | public |
 | [signaldaw](https://github.com/mgkvibez/signaldaw) | 6 | 40 kB | 3 | 2026-11-10 | quiet | public |
-| [flakedetective](https://github.com/mgkvibez/flakedetective) | 6 | 38 kB | 2 | 2026-10-31 | quiet | public |
 | ma-lab | 6 | 98 kB | 2 | 2026-10-16 | quiet | private |
-| [webhook-outbox](https://github.com/mgkvibez/webhook-outbox) | 5 | 39 kB | 3 | 2026-11-03 | quiet | public |
-| [paystack-webhooks](https://github.com/mgkvibez/paystack-webhooks) | 5 | 50 kB | 2 | 2026-11-01 | quiet | public |
-| [doc-drift](https://github.com/mgkvibez/doc-drift) | 5 | 20 kB | 2 | 2026-10-31 | quiet | public |
+| [infra-hardening-checks](https://github.com/mgkvibez/infra-hardening-checks) | 5 | 22 kB | 2 | 2026-12-13 | occupied | public |
 | [Agentic-project](https://github.com/mgkvibez/Agentic-project) | 5 | 4 kB | 3 | 2026-10-31 | quiet | public |
 | [telegram-webhook-starter](https://github.com/mgkvibez/telegram-webhook-starter) | 5 | 27 kB | 1 | 2026-10-31 | quiet | public |
+| [project-omega](https://github.com/mgkvibez/project-omega) | 4 | 77 kB | 2 | 2026-12-13 | occupied | public |
+| [kali-auto-suite](https://github.com/mgkvibez/kali-auto-suite) | 4 | 28 kB | 2 | 2026-12-13 | occupied | public |
+| [globahire](https://github.com/mgkvibez/globahire) | 4 | 83 kB | 2 | 2026-12-13 | occupied | public |
+| [idemcheck](https://github.com/mgkvibez/idemcheck) | 4 | 35 kB | 2 | 2026-12-13 | occupied | public |
 | [the-intel](https://github.com/mgkvibez/the-intel) | 4 | 1.5 MB | 2 | 2026-10-31 | quiet | public |
 | [bolt](https://github.com/mgkvibez/bolt) | 4 | 14.1 MB | 2 | 2026-10-31 | quiet | public |
 | [pocketcrdt](https://github.com/mgkvibez/pocketcrdt) | 4 | 7 kB | 2 | 2026-10-31 | quiet | public |
 | [bolt.dye](https://github.com/mgkvibez/bolt.dye) | 4 | 2.1 MB | 2 | 2026-10-31 | quiet | public |
-| [infra-hardening-checks](https://github.com/mgkvibez/infra-hardening-checks) | 4 | 21 kB | 2 | 2026-10-31 | quiet | public |
 | [discord-webhook-starter](https://github.com/mgkvibez/discord-webhook-starter) | 4 | 24 kB | 1 | 2026-10-31 | quiet | public |
-| [idemcheck](https://github.com/mgkvibez/idemcheck) | 3 | 33 kB | 2 | 2026-11-02 | quiet | public |
+| [errgrade](https://github.com/mgkvibez/errgrade) | 3 | 28 kB | 2 | 2026-12-13 | occupied | public |
 | [the-intels](https://github.com/mgkvibez/the-intels) | 3 | 25 kB | 2 | 2026-10-31 | quiet | public |
 | [open_hands](https://github.com/mgkvibez/open_hands) | 3 | 1 kB | 2 | 2026-10-31 | quiet | public |
-| [globahire](https://github.com/mgkvibez/globahire) | 3 | 81 kB | 2 | 2026-10-31 | quiet | public |
-| [kali-auto-suite](https://github.com/mgkvibez/kali-auto-suite) | 3 | 27 kB | 2 | 2026-10-31 | quiet | public |
-| [project-omega](https://github.com/mgkvibez/project-omega) | 3 | 75 kB | 2 | 2026-10-31 | quiet | public |
 | [webcontainer](https://github.com/mgkvibez/webcontainer) | 3 | 10 kB | 2 | 2026-10-23 | dormant | public |
 | lisa | 3 | 69 kB | 1 | 2026-08-13 | dormant | private |
 | Agents | 3 | 7 kB | 1 | 2026-07-22 | dormant | private |
+| Heimdall-II | 2 | 34 kB | 1 | 2026-12-13 | occupied | private |
+| [postmortem-tracker](https://github.com/mgkvibez/postmortem-tracker) | 2 | 20 kB | 2 | 2026-12-13 | occupied | public |
+| [codeowners-drift](https://github.com/mgkvibez/codeowners-drift) | 2 | 14 kB | 2 | 2026-12-13 | occupied | public |
 | [portfolio](https://github.com/mgkvibez/portfolio) | 2 | 7 kB | 0 | 2026-12-10 | occupied | public |
-| [errgrade](https://github.com/mgkvibez/errgrade) | 2 | 27 kB | 2 | 2026-11-02 | quiet | public |
 | [bolt.gives](https://github.com/mgkvibez/bolt.gives) | 2 | 5.7 MB | 2 | 2026-10-31 | quiet | public |
 | qttx-app | 2 | 2 kB | 1 | 2026-10-16 | quiet | private |
-| [codeowners-drift](https://github.com/mgkvibez/codeowners-drift) | 1 | 13 kB | 2 | 2026-11-02 | quiet | public |
-| [postmortem-tracker](https://github.com/mgkvibez/postmortem-tracker) | 1 | 19 kB | 2 | 2026-11-02 | quiet | public |
-| Heimdall-II | 1 | 33 kB | 1 | 2026-11-01 | quiet | private |
 | openclaw | 1 | 53 kB | 1 | 2026-08-12 | dormant | private |
 | blog-agility-cms-nextjs | 1 | 154 kB | 1 | 2025-12-01 | dormant | private |
 | bolt.new | 1 | 841 kB | 1 | 2025-12-01 | dormant | private |
 
 _Private repositories are listed for their activity only — they are not linked, because the link would 404 for everyone but me._
 
-_Generated by `cards/` on 2026-12-13, from the live GitHub GraphQL API. Table maintained between the cards:table markers._
+_Generated by `cards/` on 2026-12-14, from the live GitHub GraphQL API. Table maintained between the cards:table markers._
 <!-- cards:table:end -->
 
 </details>
